@@ -1,0 +1,24 @@
+{
+  "name": "@steel-aura/nx-sync-webhooks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Verified BUILD-NX integration receipts (GitHub, Netlify, OpenAI, nx) as sync-kernel-shaped events. Mock/fail-closed only; operational=false.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./fixtures": "./fixtures/receipts.mjs"
+  },
+  "files": [
+    "src",
+    "fixtures",
+    "docs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
